@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shridhar S | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="fade-in">
+    <h1>Shridhar S</h1>
+    <p>Java & Web Developer | Cloud Enthusiast | Problem Solver</p>
+    <a href="Shridhar_S-Resume.pdf" download class="btn">📄 Download Resume</a>
+  </header>
+
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>
+      Results-driven Java Developer skilled in object-oriented programming and cloud-based application security.
+      Experienced in building end-to-end web and Android solutions using Java, MySQL, HTML, CSS, and JavaScript.
+      Passionate about solving real-world problems through secure and scalable applications.
+    </p>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li><strong>Languages:</strong> Java, SQL, JavaScript, HTML5, CSS3, C</li>
+      <li><strong>Frameworks & Tools:</strong> Spring Boot (basics), JDBC, IntelliJ IDEA, Eclipse</li>
+      <li><strong>Database:</strong> MySQL</li>
+      <li><strong>Cloud & Security:</strong> AWS (S3, EC2, IAM, CloudWatch, GuardDuty), pfSense, Wazuh</li>
+      <li><strong>Concepts:</strong> OOP, DSA, Cloud Security, SDLC</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+
+
+    <div class="project-card">
+      <h3>Waste Food Management & Donation App</h3>
+      <p>Android app connecting food donors with NGOs and recipients to reduce food waste.</p>
+      <p><strong>Tech Used:</strong> Java, Android Studio, MySQL</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Online Movie Booking System</h3>
+      <p>Dynamic web app for movie seat booking, showtime management, and secure booking.</p>
+      <p><strong>Tech Used:</strong> HTML, CSS, JavaScript, MySQL</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Crime Rate Detection using K-Means Algorithm</h3>
+      <p>Web app analyzing regional crime data using clustering and dashboards for insights.</p>
+      <p><strong>Tech Used:</strong> Java, Python, MySQL</p>
+    </div>
+  </section>
+
+    <section id="experience" class="fade-in">
+  <h2>Professional Experience</h2>
+  <div class="experience-card">
+    <h3>Cybersecurity Intern – Cybersecurity Finishing School</h3>
+    <p><strong>Duration:</strong> Feb 2024 – Apr 2024</p>
+    <ul>
+      <li>Secured AWS cloud environments (S3, EC2, IAM) by configuring roles, policies, and encryption to improve access control compliance.</li>
+      <li>Deployed monitoring and incident response mechanisms using CloudTrail and CloudWatch to reduce anomaly detection time.</li>
+      <li>Implemented firewall and intrusion detection setups via pfSense and Wazuh for enhanced threat prevention.</li>
+      <li>Collaborated in Red, Blue, and Purple team simulations to identify and patch vulnerabilities effectively.</li>
+    </ul>
+  </div>
+</section>
+
+  <section id="certifications" class="fade-in">
+    <h2>Certifications</h2>
+    <ul>
+      <li>AWS Cloud Practitioner Essentials – Amazon Web Services</li>
+      <li>Java Programming – Infosys Springboard</li>
+      <li>Cyber Security Finishing School</li>
+      <li>Artificial Intelligence Fundamentals – AI Premier Program</li>
+    </ul>
+  </section>
+
+  <section id="achievements" class="fade-in">
+    <h2>Achievements</h2>
+    <ul>
+      <li>Delivered 3+ academic software projects following full SDLC.</li>
+      <li>Contributed to coding and cybersecurity workshops.</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>Contact</h2>
+    <p>📧 <a href="mailto:shridharsshridhar2003@gmail.com">shridharsshridhar2003@gmail.com</a></p>
+    <p>💻 <a href="https://github.com/ShridharS123" target="_blank">github.com/ShridharS123</a></p>
+    <p>🔗 <a href="https://linkedin.com/in/shridhar--s" target="_blank">linkedin.com/in/shridhar--s</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Shridhar S | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Fade-in animation when scrolling
+    const elements = document.querySelectorAll(".fade-in");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    });
+    elements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
